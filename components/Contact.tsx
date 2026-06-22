@@ -14,7 +14,7 @@ export default function Contact() {
           <p className="text-slate-600 leading-7">
             Toronto, Ontario, Canada
             <br />
-            Email: build@razeworks.com
+            Email: bharathivellapandian@razeworks.com
             <br />
             Phone: +1 6478060678
           </p>
