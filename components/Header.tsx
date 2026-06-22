@@ -20,11 +20,11 @@ export default function Header() {
   />
 
   <div className="flex flex-col leading-tight">
-    <span className="text-2xl font-black bg-gradient-to-r from-emerald-600 via-blue-600 to-cyan-500 bg-clip-text text-transparent">
+    <span className="text-2xl font-black bg-linear-to-r from-emerald-600 via-blue-600 to-cyan-500 bg-clip-text text-transparent">
       Razeworks
     </span>
 
-    <span className="text-xs md:text-sm font-medium text-slate-500 tracking-wide">
+    <span className="text-xs md:text-sm font-medium text-white/90 tracking-wide">
       AI Software Development Company
     </span>
   </div>
@@ -36,43 +36,41 @@ export default function Header() {
 
           <a
             href="#about"
-            className="px-4 py-2 rounded-full text-base font-semibold text-slate-700 hover:text-white hover:bg-gradient-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"
+            className="px-4 py-2 rounded-full text-base font-semibold text-white hover:text-white hover:bg-linear-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"
           >
             About
           </a>
 
           <a
             href="#services"
-            className="px-4 py-2 rounded-full text-base font-semibold text-slate-700 hover:text-white hover:bg-gradient-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"
+            className="px-4 py-2 rounded-full text-base font-semibold text-white hover:text-white hover:bg-linear-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"
           >
             Services
           </a>
 
           <a
             href="#insights"
-            className="px-4 py-2 rounded-full text-base font-semibold text-slate-700 hover:text-white hover:bg-gradient-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"
+            className="px-4 py-2 rounded-full text-base font-semibold text-white hover:text-white hover:bg-linear-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"
           >
             Insights
           </a>
 
           <a
             href="#careers"
-            className="px-4 py-2 rounded-full text-base font-semibold text-slate-700 hover:text-white hover:bg-gradient-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"
+            className="px-4 py-2 rounded-full text-base font-semibold text-white hover:text-white hover:bg-linear-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"
           >
             Careers
           </a>
 
           <a
             href="#clients"
-            className="px-4 py-2 rounded-full text-base font-semibold text-slate-700 hover:text-white hover:bg-gradient-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"
-          >
+className="px-4 py-2 rounded-full text-base font-semibold text-white hover:text-white hover:bg-linear-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"          >
             Clients
           </a>
 
           <a
             href="#contact"
-            className="ml-3 px-6 py-3 rounded-full bg-gradient-to-r from-emerald-500 via-blue-500 to-cyan-500 text-white font-bold shadow-lg hover:scale-105 transition-all duration-300"
-          >
+className="px-4 py-2 rounded-full text-base font-semibold text-white hover:text-white hover:bg-linear-to-r hover:from-emerald-500 hover:to-blue-600 transition-all duration-300"          >
             Contact Us
           </a>
 

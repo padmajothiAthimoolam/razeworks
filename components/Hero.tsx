@@ -13,7 +13,7 @@ export default function Hero() {
       />
 
       {/* Dark Overlay */}
-     <div className="absolute inset-0 bg-gradient-to-r from-slate-950/60 via-slate-950/35 to-slate-950/10" />
+     <div className="absolute inset-0 bg-linear-to-r from-slate-950/60 via-slate-950/35 to-slate-950/10" />
 
       {/* Animated Glow */}
       <div className="absolute top-20 right-20 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl animate-pulse" />
@@ -29,15 +29,17 @@ export default function Hero() {
 
           <h1 className="text-5xl md:text-7xl font-black leading-tight">
             Transform Ideas Into
-            <span className="block bg-gradient-to-r from-emerald-400 via-blue-400 to-cyan-300 bg-clip-text text-transparent">
+            <span className="block bg-linear-to-r from-emerald-400 via-blue-400 to-cyan-300 bg-clip-text text-transparent">
               Intelligent AI Solutions
             </span>
           </h1>
 
           <p className="hero-description mt-8 max-w-3xl text-xl leading-9">
-            Razeworks helps businesses accelerate innovation through custom AI
-            applications, Generative AI, automation platforms, intelligent data
-            systems, and enterprise-grade software development.
+            Razeworks is a Canada-based technology company specializing in AI-powered
+            software development, custom web applications, digital transformation,
+            Generative AI, intelligent automation, and innovative digital solutions
+            that help organizations accelerate growth, improve efficiency, and create
+            meaningful community impact.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
